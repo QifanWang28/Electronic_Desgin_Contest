@@ -8,7 +8,7 @@ AutoCar 为21年智能小车题的复现代码
 
 Competition为23年电赛比赛时候的代码
 
-Report是我们手机来的一些报告
+Report是我们收集来的一些报告
 
 ___
 
